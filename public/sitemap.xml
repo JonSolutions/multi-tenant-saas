@@ -6,7 +6,7 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://multi-tenant-saas-chi/</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/</loc>
     <lastmod>2025-09-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -14,21 +14,21 @@
 
   <!-- Core Product Pages -->
   <url>
-    <loc>https://multi-tenant-saas-chi/features</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features</loc>
     <lastmod>2025-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/pricing</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/pricing</loc>
     <lastmod>2025-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/demo</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/demo</loc>
     <lastmod>2025-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -36,56 +36,56 @@
 
   <!-- Feature-Specific Pages -->
   <url>
-    <loc>https://multi-tenant-saas-chi/features/property-management</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features/property-management</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/features/rent-collection</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features/rent-collection</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/features/tenant-management</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features/tenant-management</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/features/lease-tracking</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features/lease-tracking</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/features/financial-reporting</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features/financial-reporting</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/features/maintenance-requests</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features/maintenance-requests</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/features/tenant-screening</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features/tenant-screening</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/features/document-management</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/features/document-management</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -93,28 +93,28 @@
 
   <!-- Target Market Pages -->
   <url>
-    <loc>https://multi-tenant-saas-chi/landlords</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/landlords</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/property-managers</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/property-managers</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/real-estate-investors</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/real-estate-investors</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/property-management-companies</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/property-management-companies</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -122,28 +122,28 @@
 
   <!-- Solutions by Property Type -->
   <url>
-    <loc>https://multi-tenant-saas-chi/solutions/residential-properties</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/solutions/residential-properties</loc>
     <lastmod>2025-08-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/solutions/commercial-properties</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/solutions/commercial-properties</loc>
     <lastmod>2025-08-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/solutions/multi-family-housing</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/solutions/multi-family-housing</loc>
     <lastmod>2025-08-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/solutions/vacation-rentals</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/solutions/vacation-rentals</loc>
     <lastmod>2025-08-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -151,63 +151,63 @@
 
   <!-- Resources & Education -->
   <url>
-    <loc>https://multi-tenant-saas-chi/blog</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/blog</loc>
     <lastmod>2025-09-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/resources</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/resources</loc>
     <lastmod>2025-08-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/resources/property-management-guide</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/resources/property-management-guide</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/resources/rent-collection-best-practices</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/resources/rent-collection-best-practices</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/resources/tenant-screening-checklist</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/resources/tenant-screening-checklist</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/resources/lease-agreement-templates</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/resources/lease-agreement-templates</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/resources/property-management-calculator</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/resources/property-management-calculator</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/webinars</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/webinars</loc>
     <lastmod>2025-08-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/case-studies</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/case-studies</loc>
     <lastmod>2025-08-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -215,35 +215,35 @@
 
   <!-- Integration & API Pages -->
   <url>
-    <loc>https://multi-tenant-saas-chi/integrations</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/integrations</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/api</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/api</loc>
     <lastmod>2025-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/integrations/quickbooks</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/integrations/quickbooks</loc>
     <lastmod>2025-07-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/integrations/stripe</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/integrations/stripe</loc>
     <lastmod>2025-07-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/integrations/zillow</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/integrations/zillow</loc>
     <lastmod>2025-07-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -251,35 +251,35 @@
 
   <!-- Company & Legal Pages -->
   <url>
-    <loc>https://multi-tenant-saas-chi/about</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/about</loc>
     <lastmod>2025-07-15</lastmod>
     <changefreq>quarterly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/contact</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/contact</loc>
     <lastmod>2025-07-01</lastmod>
     <changefreq>quarterly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/careers</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/careers</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/press</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/press</loc>
     <lastmod>2025-08-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/partners</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/partners</loc>
     <lastmod>2025-07-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -287,35 +287,35 @@
 
   <!-- Support & Documentation -->
   <url>
-    <loc>https://multi-tenant-saas-chi/support</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/support</loc>
     <lastmod>2025-08-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/help</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/help</loc>
     <lastmod>2025-08-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/getting-started</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/getting-started</loc>
     <lastmod>2025-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/tutorials</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/tutorials</loc>
     <lastmod>2025-08-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/status</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/status</loc>
     <lastmod>2025-09-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.4</priority>
@@ -323,28 +323,28 @@
 
   <!-- Legal Pages -->
   <url>
-    <loc>https://multi-tenant-saas-chi/privacy</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/privacy</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>annually</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/terms</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/terms</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>annually</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/security</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/security</loc>
     <lastmod>2025-07-10</lastmod>
     <changefreq>quarterly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/gdpr</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/gdpr</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>annually</changefreq>
     <priority>0.3</priority>
@@ -352,35 +352,35 @@
 
   <!-- Geographic/Location-Based Pages -->
   <url>
-    <loc>https://multi-tenant-saas-chi/locations/usa</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/locations/usa</loc>
     <lastmod>2025-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/locations/california</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/locations/california</loc>
     <lastmod>2025-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/locations/texas</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/locations/texas</loc>
     <lastmod>2025-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/locations/florida</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/locations/florida</loc>
     <lastmod>2025-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/locations/new-york</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/locations/new-york</loc>
     <lastmod>2025-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -388,28 +388,28 @@
 
   <!-- Comparison Pages -->
   <url>
-    <loc>https://multi-tenant-saas-chi/vs/appfolio</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/vs/appfolio</loc>
     <lastmod>2025-08-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/vs/buildium</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/vs/buildium</loc>
     <lastmod>2025-08-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/vs/rentspree</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/vs/rentspree</loc>
     <lastmod>2025-08-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/vs/cozy</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/vs/cozy</loc>
     <lastmod>2025-08-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -417,28 +417,28 @@
 
   <!-- Landing Pages for Marketing Campaigns -->
   <url>
-    <loc>https://multi-tenant-saas-chi/free-trial</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/free-trial</loc>
     <lastmod>2025-08-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/schedule-demo</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/schedule-demo</loc>
     <lastmod>2025-08-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/property-management-software</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/property-management-software</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/rent-collection-software</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/rent-collection-software</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -446,21 +446,21 @@
 
   <!-- Recent Blog Posts (Sample - these would be dynamic) -->
   <url>
-    <loc>https://multi-tenant-saas-chi/blog/streamline-rent-collection-2024</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/blog/streamline-rent-collection-2024</loc>
     <lastmod>2025-09-05</lastmod>
     <changefreq>never</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/blog/tenant-screening-best-practices</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/blog/tenant-screening-best-practices</loc>
     <lastmod>2025-09-01</lastmod>
     <changefreq>never</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://multi-tenant-saas-chi/blog/property-management-trends-2024</loc>
+    <loc>https://multi-tenant-saas-chi.vercel.app/blog/property-management-trends-2024</loc>
     <lastmod>2025-08-28</lastmod>
     <changefreq>never</changefreq>
     <priority>0.4</priority>
